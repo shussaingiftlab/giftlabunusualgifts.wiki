@@ -1,0 +1,7 @@
+If you’re looking for a gift for any occasion, for any recipient, then look no further! GiftLab has a boundless range of gifts to suit everyone, for all occasions, and budgets too! All with fast shipping. Whether you’re looking for [Unusual Gifts](http://www.giftlab.co.uk), leaving gifts for a work colleague or a thank you gift for your best friend, you will find something truly unique at GiftLab.
+
+GiftLab was first established in 2004 with the soul aim to solve those gift buying dilemmas and we do it with well. We strive to bring you the best, most unusual gifts suitable for even the hard to buy for.
+
+Our extensive range of Gifts are the perfect solution for any occasion, whether you’re looking for something for Thank You Gifts for your best friend, a leaving gift for a coworker, a father’s day gift or a cool birthday gift, GiftLab has it all. As men are notoriously Hard to buy for our range of Gifts for Men which includes gadgets, travel gifts and novelty gifts will suit the most difficult to buy for, we even have gifts for men that have everything and want nothing!
+
+If it’s gift Ideas you’re after, again [GiftLab](http://www.giftlab.co.uk) are here to serve. Our popular blog is packed full of gift Ideas that will inspire, composed by experts that truly understand your needs and what’s hot and what’s not. From trending gifts such as the Scratch off Map to more classic gifts such as maps or Socks, your search is over.
